@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Selection | Smart Scheme Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">SheRise<span>.</span></a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="schemes.html">Schemes</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" style="text-align:center; justify-content:center; min-height:280px;">
+    <div class="hero-content">
+        <p class="welcome">YOUR LANGUAGE, YOUR COMFORT</p>
+        <h1>Choose Your <span>Language</span></h1>
+        <p class="hero-description" style="margin:auto;">
+            Select your preferred language to explore our website.
+        </p>
+    </div>
+</section>
+
+<section class="features">
+
+    <div class="section-heading">
+        <p>LANGUAGE SETTINGS</p>
+        <h2>Select a Language</h2>
+    </div>
+
+    <div class="feature-grid">
+
+        <div class="feature-card" style="text-align:center;">
+            <h2>🇬🇧</h2>
+            <h3>English</h3>
+            <p>Explore the website in English.</p>
+
+            <button class="primary-btn"
+                onclick="selectLanguage('en')">
+                Select English
+            </button>
+        </div>
+
+        <div class="feature-card" style="text-align:center;">
+            <h2>🇮🇳</h2>
+            <h3>ಕನ್ನಡ</h3>
+            <p>ವೆಬ್‌ಸೈಟ್ ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಅನ್ವೇಷಿಸಿ.</p>
+
+            <button class="primary-btn"
+                onclick="selectLanguage('kn')">
+                ಕನ್ನಡ ಆಯ್ಕೆಮಾಡಿ
+            </button>
+        </div>
+
+    </div>
+
+    <div class="feature-card"
+         style="max-width:600px; margin:30px auto; text-align:center;">
+
+        <h3 id="languageMessage">Your selected language will appear here.</h3>
+
+        <p id="languageDescription">
+            Choose English or Kannada above.
+        </p>
+
+        <a href="index.html" class="primary-btn">
+            Go to Home
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <h2>SheRise.</h2>
+    <p>Empowering Women, Connecting Opportunities.</p>
+    <p>© 2026 Smart Scheme Finder. All Rights Reserved.</p>
+</footer>
+
+<script>
+function selectLanguage(language) {
+
+    const message = document.getElementById("languageMessage");
+    const description = document.getElementById("languageDescription");
+
+    if (language === "kn") {
+
+        document.documentElement.lang = "kn";
+
+        message.textContent = "ಕನ್ನಡ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆ ಮಾಡಲಾಗಿದೆ!";
+        description.textContent =
+            "ನಿಮ್ಮ ಭಾಷೆಯ ಆಯ್ಕೆ ಯಶಸ್ವಿಯಾಗಿದೆ.";
+
+        localStorage.setItem("preferredLanguage", "kn");
+
+    } else {
+
+        document.documentElement.lang = "en";
+
+        message.textContent = "English language selected!";
+        description.textContent =
+            "Your language preference has been selected.";
+
+        localStorage.setItem("preferredLanguage", "en");
+    }
+}
+</script>
+
+</body>
+</html>
