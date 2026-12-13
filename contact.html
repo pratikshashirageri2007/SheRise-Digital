@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Smart Scheme Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">SheRise<span>.</span></a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="schemes.html">Schemes</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="register.html" class="register-btn">Register</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero" style="text-align:center; justify-content:center; min-height:280px;">
+        <div class="hero-content">
+            <p class="welcome">WE ARE HERE TO HELP</p>
+            <h1>Contact <span>Us</span></h1>
+            <p class="hero-description" style="margin:auto;">
+                Have questions or suggestions? We would love to hear from you.
+            </p>
+        </div>
+    </section>
+
+    <section class="features">
+
+        <div class="section-heading">
+            <p>GET IN TOUCH</p>
+            <h2>Send Us a Message</h2>
+        </div>
+
+        <div class="feature-card" style="max-width:650px; margin:auto; text-align:left;">
+
+            <form id="contactForm">
+
+                <label for="name">Full Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your full name"
+                    required
+                    style="width:100%; padding:14px; margin:10px 0 20px; border:1px solid #d9b9e8; border-radius:10px;"
+                >
+
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                    style="width:100%; padding:14px; margin:10px 0 20px; border:1px solid #d9b9e8; border-radius:10px;"
+                >
+
+                <label for="subject">Subject</label>
+                <input
+                    type="text"
+                    id="subject"
+                    placeholder="Enter message subject"
+                    required
+                    style="width:100%; padding:14px; margin:10px 0 20px; border:1px solid #d9b9e8; border-radius:10px;"
+                >
+
+                <label for="message">Your Message</label>
+                <textarea
+                    id="message"
+                    rows="5"
+                    placeholder="Write your message here..."
+                    required
+                    style="width:100%; padding:14px; margin:10px 0 20px; border:1px solid #d9b9e8; border-radius:10px; resize:vertical;"
+                ></textarea>
+
+                <button type="submit" class="primary-btn"
+                    style="border:none; cursor:pointer; width:100%;">
+                    Send Message
+                </button>
+
+                <p id="formMessage" style="margin-top:15px; text-align:center;"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <section class="features" style="background:#fff0f8;">
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <div class="feature-icon">📧</div>
+                <h3>Email Support</h3>
+                <p>Contact our support team for assistance.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">💬</div>
+                <h3>Send Feedback</h3>
+                <p>Share your suggestions to improve our platform.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🤝</div>
+                <h3>We Support You</h3>
+                <p>We aim to make scheme information easier to access.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <h2>SheRise.</h2>
+    <p>Empowering Women, Connecting Opportunities.</p>
+    <p>© 2026 Smart Scheme Finder. All Rights Reserved.</p>
+</footer>
+
+<script>
+    const contactForm = document.getElementById("contactForm");
+    const formMessage = document.getElementById("formMessage");
+
+    contactForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        formMessage.style.color = "#7029a5";
+        formMessage.textContent =
+            "Thank you! Your message is ready. Backend connection is coming soon.";
+
+        contactForm.reset();
+    });
+</script>
+
+</body>
+</html>
