@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Login | Smart Scheme Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">SheRise<span>.</span></a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="schemes.html">Schemes</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <a href="register.html" class="register-btn">Register</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+<section class="features">
+
+    <div class="section-heading">
+        <p>WELCOME BACK</p>
+        <h2>Login to SheRise</h2>
+        <p>Access your opportunities and dashboard.</p>
+    </div>
+
+    <div class="feature-card"
+         style="max-width:480px; margin:auto; text-align:left;">
+
+        <form id="loginForm">
+
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your registered email"
+                required
+                style="width:100%; padding:14px; margin:10px 0 22px; border:1px solid #d9b9e8; border-radius:10px;"
+            >
+
+            <label for="password">Password</label>
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter your password"
+                required
+                style="width:100%; padding:14px; margin:10px 0 22px; border:1px solid #d9b9e8; border-radius:10px;"
+            >
+
+            <button
+                type="submit"
+                class="primary-btn"
+                style="width:100%; border:none; cursor:pointer;"
+            >
+                Login
+            </button>
+
+            <p id="loginMessage"
+               style="margin-top:18px; text-align:center;">
+            </p>
+
+        </form>
+
+        <p style="text-align:center; margin-top:22px;">
+            Don't have an account?
+            <a href="register.html" style="color:#a13bba;">
+                Register here
+            </a>
+        </p>
+
+        <p style="text-align:center; margin-top:15px;">
+            <a href="index.html" style="color:#a13bba;">
+                Back to Home
+            </a>
+        </p>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <h2>SheRise.</h2>
+    <p>Empowering Women, Connecting Opportunities.</p>
+    <p>© 2026 Smart Scheme Finder. All Rights Reserved.</p>
+</footer>
+
+<script>
+    const loginForm = document.getElementById("loginForm");
+
+    loginForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const message = document.getElementById("loginMessage");
+
+        message.style.color = "#7029a5";
+        message.textContent =
+            "Login interface completed! Java backend authentication will be connected soon.";
+    });
+</script>
+
+</body>
+</html>
