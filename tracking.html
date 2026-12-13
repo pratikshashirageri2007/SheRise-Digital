@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Tracking | Smart Scheme Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">SheRise<span>.</span></a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="schemes.html">Schemes</a></li>
+            <li><a href="profile.html">My Profile</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="login-btn">Logout</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" style="text-align:center; justify-content:center; min-height:280px;">
+    <div class="hero-content">
+        <p class="welcome">APPLICATION STATUS</p>
+        <h1>Track Your <span>Application</span></h1>
+        <p class="hero-description" style="margin:auto;">
+            Stay updated on your government scheme application progress.
+        </p>
+    </div>
+</section>
+
+<section class="features">
+
+    <div class="section-heading">
+        <p>TRACK YOUR PROGRESS</p>
+        <h2>Check Application Status</h2>
+    </div>
+
+    <div class="feature-card"
+         style="max-width:600px; margin:auto;">
+
+        <form id="trackingForm">
+
+            <label for="applicationId">Application ID</label>
+
+            <input
+                type="text"
+                id="applicationId"
+                placeholder="Enter your application ID"
+                required
+                style="width:100%; padding:15px; margin:15px 0 20px; border:1px solid #d9b9e8; border-radius:10px;"
+            >
+
+            <button type="submit" class="primary-btn"
+                style="width:100%; border:none; cursor:pointer;">
+                Track Application
+            </button>
+
+        </form>
+
+        <div id="trackingResult" style="margin-top:25px;"></div>
+
+    </div>
+
+</section>
+
+<section class="features" style="background:#fff0f8;">
+
+    <div class="section-heading">
+        <p>APPLICATION PROCESS</p>
+        <h2>Understand Your Status</h2>
+    </div>
+
+    <div class="feature-container">
+
+        <div class="feature-card">
+            <div class="feature-icon">⏳</div>
+            <h3>Pending</h3>
+            <p>Your application is waiting for review.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">✅</div>
+            <h3>Approved</h3>
+            <p>Your application has been approved.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">❌</div>
+            <h3>Rejected</h3>
+            <p>Your application was not approved.</p>
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <h2>SheRise.</h2>
+    <p>Empowering Women, Connecting Opportunities.</p>
+    <p>© 2026 Smart Scheme Finder. All Rights Reserved.</p>
+</footer>
+
+<script>
+    const trackingForm = document.getElementById("trackingForm");
+
+    trackingForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const applicationId =
+            document.getElementById("applicationId").value.trim();
+
+        const result =
+            document.getElementById("trackingResult");
+
+        result.innerHTML = `
+            <h3 style="color:#7029a5;">Application ID: ${applicationId.replace(/[&<>"']/g, function(char) {
+                return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char];
+            })}</h3>
+            <p style="margin-top:12px; color:#d28b28;">
+                Application tracking will be available after
+                Java backend and MySQL integration.
+            </p>
+        `;
+    });
+</script>
+
+</body>
+</html>
