@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Government Schemes | Smart Scheme Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">SheRise<span>.</span></a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="schemes.html">Schemes</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="register.html" class="register-btn">Register</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero" style="text-align:center; justify-content:center; min-height:300px;">
+        <div class="hero-content">
+            <p class="welcome">EXPLORE OPPORTUNITIES</p>
+            <h1>Government <span>Schemes</span></h1>
+            <p class="hero-description" style="margin:auto;">
+                Discover government schemes that support women's
+                education, employment, entrepreneurship and financial independence.
+            </p>
+        </div>
+    </section>
+
+    <section class="features">
+
+        <div class="section-heading">
+            <p>FIND YOUR OPPORTUNITY</p>
+            <h2>Search Government Schemes</h2>
+        </div>
+
+        <input
+            type="text"
+            id="schemeSearch"
+            placeholder="Search schemes..."
+            style="width:100%; max-width:550px; padding:16px; border:2px solid #e3c5f0; border-radius:30px; font-size:16px; outline:none;"
+        >
+
+        <div class="feature-container" style="margin-top:35px;">
+
+            <div class="feature-card scheme-card">
+                <div class="feature-icon">💰</div>
+                <h3>Financial Support</h3>
+                <p>Explore financial assistance and savings opportunities.</p>
+                <p><strong>Category:</strong> Finance</p>
+                <a href="login.html" class="primary-btn">Check Details</a>
+            </div>
+
+            <div class="feature-card scheme-card">
+                <div class="feature-icon">🎓</div>
+                <h3>Education Support</h3>
+                <p>Discover scholarships and educational assistance.</p>
+                <p><strong>Category:</strong> Education</p>
+                <a href="login.html" class="primary-btn">Check Details</a>
+            </div>
+
+            <div class="feature-card scheme-card">
+                <div class="feature-icon">👩‍💻</div>
+                <h3>Skill Development</h3>
+                <p>Find opportunities for training and career development.</p>
+                <p><strong>Category:</strong> Employment</p>
+                <a href="login.html" class="primary-btn">Check Details</a>
+            </div>
+
+            <div class="feature-card scheme-card">
+                <div class="feature-icon">🏢</div>
+                <h3>Business Support</h3>
+                <p>Explore support for women entrepreneurs and businesses.</p>
+                <p><strong>Category:</strong> Business</p>
+                <a href="login.html" class="primary-btn">Check Details</a>
+            </div>
+
+            <div class="feature-card scheme-card">
+                <div class="feature-icon">🏥</div>
+                <h3>Health Support</h3>
+                <p>Learn about women's health and welfare programmes.</p>
+                <p><strong>Category:</strong> Health</p>
+                <a href="login.html" class="primary-btn">Check Details</a>
+            </div>
+
+            <div class="feature-card scheme-card">
+                <div class="feature-icon">🌱</div>
+                <h3>Rural Development</h3>
+                <p>Explore opportunities for rural women's development.</p>
+                <p><strong>Category:</strong> Rural Development</p>
+                <a href="login.html" class="primary-btn">Check Details</a>
+            </div>
+
+        </div>
+
+        <p id="noResults" style="display:none; margin-top:30px; color:#9b318c;">
+            No matching schemes found.
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+    <h2>SheRise.</h2>
+    <p>Empowering Women, Connecting Opportunities.</p>
+    <p>© 2026 Smart Scheme Finder. All Rights Reserved.</p>
+</footer>
+
+<script>
+    const searchInput = document.getElementById("schemeSearch");
+    const schemeCards = document.querySelectorAll(".scheme-card");
+    const noResults = document.getElementById("noResults");
+
+    searchInput.addEventListener("input", function () {
+        const searchValue = this.value.toLowerCase();
+        let visibleCount = 0;
+
+        schemeCards.forEach(function (card) {
+            const matches = card.textContent.toLowerCase().includes(searchValue);
+
+            card.style.display = matches ? "block" : "none";
+
+            if (matches) {
+                visibleCount++;
+            }
+        });
+
+        noResults.style.display = visibleCount === 0 ? "block" : "none";
+    });
+</script>
+
+</body>
+</html>
