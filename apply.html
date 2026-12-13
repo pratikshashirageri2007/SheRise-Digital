@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply for Scheme | Smart Scheme Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">SheRise<span>.</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="schemes.html">Schemes</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+        <div class="nav-buttons">
+            <a href="login.html" class="login-btn">Login</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" style="text-align:center; justify-content:center; min-height:280px;">
+    <div class="hero-content">
+        <p class="welcome">YOUR OPPORTUNITY STARTS HERE</p>
+        <h1>Scheme <span>Application</span></h1>
+        <p class="hero-description" style="margin:auto;">
+            Fill in your details to begin your scheme application.
+        </p>
+    </div>
+</section>
+
+<section class="features">
+
+    <div class="section-heading">
+        <p>APPLICATION FORM</p>
+        <h2>Enter Your Details</h2>
+    </div>
+
+    <div class="feature-card"
+         style="max-width:600px; margin:auto; text-align:left;">
+
+        <form id="applicationForm">
+
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname"
+                placeholder="Enter your full name"
+                required
+                style="width:100%; padding:13px; margin:10px 0 20px; border:1px solid #d9b9e8; border-radius:10px;">
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email"
+                placeholder="Enter your email"
+                required
+                style="width:100%; padding:13px; margin:10px 0 20px; border:1px solid #d9b9e8; border-radius:10px;">
+
+            <label for="mobile">Mobile Number</label>
+            <input type="tel" id="mobile"
+                pattern="[0-9]{10}"
+                maxlength="10"
+                placeholder="Enter 10-digit mobile number"
+                required
+                style="width:100%; padding:13px; margin:10px 0 20px; border:1px solid #d9b9e8; border-radius:10px;">
+
+            <label for="state">State</label>
+            <select id="state" required
+                style="width:100%; padding:13px; margin:10px 0 20px; border:1px solid #d9b9e8; border-radius:10px;">
+                <option value="">Select State</option>
+                <option>Karnataka</option>
+                <option>Maharashtra</option>
+                <option>Kerala</option>
+                <option>Tamil Nadu</option>
+                <option>Andhra Pradesh</option>
+                <option>Telangana</option>
+                <option>Other</option>
+            </select>
+
+            <label for="scheme">Select Government Scheme</label>
+            <select id="scheme" required
+                style="width:100%; padding:13px; margin:10px 0 20px; border:1px solid #d9b9e8; border-radius:10px;">
+                <option value="">Choose a Scheme</option>
+                <option>Women Empowerment Scheme</option>
+                <option>Education Support Scheme</option>
+                <option>Self Employment Scheme</option>
+                <option>Business Support Scheme</option>
+                <option>Health Support Scheme</option>
+            </select>
+
+            <label for="reason">Why are you applying?</label>
+            <textarea id="reason" rows="4"
+                placeholder="Write a short reason for applying"
+                required
+                style="width:100%; padding:13px; margin:10px 0 20px; border:1px solid #d9b9e8; border-radius:10px;"></textarea>
+
+            <button type="submit" class="primary-btn"
+                style="width:100%; border:none; cursor:pointer;">
+                Submit Application
+            </button>
+
+        </form>
+
+        <div id="applicationResult"
+             style="margin-top:20px; text-align:center;">
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <h2>SheRise.</h2>
+    <p>Empowering Women, Connecting Opportunities.</p>
+    <p>© 2026 Smart Scheme Finder. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.getElementById("applicationForm")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const result = document.getElementById("applicationResult");
+
+    result.style.color = "#7029a5";
+    result.textContent =
+        "Your application details are ready! " +
+        "Actual submission will be available after Java backend integration.";
+});
+</script>
+
+</body>
+</html>
