@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback | Smart Scheme Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">SheRise<span>.</span></a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="schemes.html">Schemes</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="login-btn">Login</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" style="text-align:center; justify-content:center; min-height:280px;">
+    <div class="hero-content">
+        <p class="welcome">WE VALUE YOUR OPINION</p>
+        <h1>Share Your <span>Feedback</span></h1>
+        <p class="hero-description" style="margin:auto;">
+            Help us improve Smart Scheme Finder.
+            Your suggestions are valuable to us.
+        </p>
+    </div>
+</section>
+
+<section class="features">
+
+    <div class="section-heading">
+        <p>YOUR VOICE MATTERS</p>
+        <h2>Feedback Form</h2>
+    </div>
+
+    <div class="feature-card"
+         style="max-width:600px; margin:auto; text-align:left;">
+
+        <form id="feedbackForm">
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name"
+                placeholder="Enter your name"
+                required
+                style="width:100%; padding:13px; margin:10px 0 20px; border:1px solid #d9b9e8; border-radius:10px;">
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email"
+                placeholder="Enter your email"
+                required
+                style="width:100%; padding:13px; margin:10px 0 20px; border:1px solid #d9b9e8; border-radius:10px;">
+
+            <label for="rating">Rate Our Website</label>
+            <select id="rating" required
+                style="width:100%; padding:13px; margin:10px 0 20px; border:1px solid #d9b9e8; border-radius:10px;">
+                <option value="">Select Rating</option>
+                <option value="5">★★★★★ - Excellent</option>
+                <option value="4">★★★★ - Very Good</option>
+                <option value="3">★★★ - Good</option>
+                <option value="2">★★ - Average</option>
+                <option value="1">★ - Needs Improvement</option>
+            </select>
+
+            <label for="message">Your Feedback</label>
+            <textarea id="message" rows="5"
+                placeholder="Write your suggestions here..."
+                required
+                style="width:100%; padding:13px; margin:10px 0 20px; border:1px solid #d9b9e8; border-radius:10px;"></textarea>
+
+            <button type="submit" class="primary-btn"
+                style="width:100%; border:none; cursor:pointer;">
+                Submit Feedback
+            </button>
+
+        </form>
+
+        <div id="feedbackResult"
+             style="margin-top:20px; text-align:center;">
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <h2>SheRise.</h2>
+    <p>Empowering Women, Connecting Opportunities.</p>
+    <p>© 2026 Smart Scheme Finder. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.getElementById("feedbackForm")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const result = document.getElementById("feedbackResult");
+
+    result.style.color = "#7029a5";
+    result.textContent =
+        "Thank you for your valuable feedback! " +
+        "Feedback storage will be enabled after Java backend integration.";
+});
+</script>
+
+</body>
+</html>
